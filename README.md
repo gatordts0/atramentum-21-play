@@ -1,14 +1,22 @@
 ﻿# Atramentum 21
 
-Roguelike blackjack. Download the latest Windows build from **Releases** and run `Atramentum21.exe`.
+Roguelike blackjack. Download a build from **Releases** and play.
 
-## Play
+## Linux
 
 1. Open the [latest release](https://github.com/gatordts0/atramentum-21-play/releases/latest)
-2. Download `Atramentum21.exe`
-3. Double-click it (Windows)
+2. Download `Atramentum21-linux-x86_64.zip`
+3. Unzip, then:
 
-No install needed. If Windows SmartScreen warns, click **More info** → **Run anyway**.
+```bash
+chmod +x Atramentum21.x86_64
+./Atramentum21.x86_64
+```
+
+## Windows
+
+1. Download `Atramentum21.exe` from the same release
+2. Double-click to run
 
 ## Controls
 
